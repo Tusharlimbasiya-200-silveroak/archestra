@@ -143,6 +143,12 @@ export const TOOL_PERMISSIONS: Record<
   create_skill_sandbox: { resource: "skill", action: "execute" },
   run_skill_command: { resource: "skill", action: "execute" },
   get_skill_sandbox_artifact: { resource: "skill", action: "execute" },
+
+  // Sorting Hat — available to all authenticated users
+  sorting_hat_sort: null,
+  patronus_cast: null,
+  floo_travel: null,
+  quidditch_stream: null,
 };
 
 /**

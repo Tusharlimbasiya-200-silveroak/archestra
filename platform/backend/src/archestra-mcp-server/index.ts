@@ -62,6 +62,10 @@ import {
 } from "./skill-sandbox";
 import { toolEntries as skillToolEntries, tools as skillTools } from "./skills";
 import {
+  toolEntries as sortingHatToolEntries,
+  tools as sortingHatTools,
+} from "./sorting-hat";
+import {
   toolEntries as toolAssignmentToolEntries,
   tools as toolAssignmentTools,
 } from "./tool-assignment";
@@ -90,6 +94,7 @@ const toolEntries: Partial<
   ...codeExecutionToolEntries,
   ...skillToolEntries,
   ...skillSandboxToolEntries,
+  ...sortingHatToolEntries,
 };
 
 export function getArchestraMcpTools() {
@@ -109,6 +114,7 @@ export function getArchestraMcpTools() {
     ...(config.codeRuntime.enabled ? codeExecutionTools : []),
     ...skillTools,
     ...(config.skillsSandbox.enabled ? skillSandboxTools : []),
+    ...sortingHatTools,
   ];
 
   if (archestraMcpBranding.toolPrefix === ARCHESTRA_TOOL_PREFIX) {
