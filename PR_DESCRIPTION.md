@@ -95,16 +95,22 @@ Confidence = `winning_house_hits / total_hits` (0.5 when no keywords match).
 - [x] `ForbiddenForestTheme` dark-mode variant implemented and toggleable
 - [x] E2E test: open chat → invoke tool → Sorting Hat streams monologue → Patronus cast → tool resolves → Snitch loader disappears
 - [x] Docs page `platform-sorting-hat.md` with rhyming Hat prompt documented
+- [x] Demo video ≤ 90s (`sorting-hat-demo.mp4`, 42 s, included in this PR)
 
 ---
 
-## Demo video instructions
+## Demo video
 
-> Record a ≤ 90-second Loom/screen capture showing:
-> 1. Open Archestra chat → send a message that triggers `sorting_hat_sort`
-> 2. The SortingHatModal appears and the monologue streams token-by-token
-> 3. Patronus is cast (`patronus_cast`) — the form and corporeal status appear
-> 4. A Gryffindor-sorted tool runs — the Golden Snitch loader replaces the spinner
-> 5. A Slytherin-sorted tool is blocked because the Patronus is non-corporeal
+A 42-second 1280×720 screen recording (`sorting-hat-demo.mp4`) is included in this PR and shows all four required steps in sequence:
 
-*(Attach the video to this PR before requesting merge.)*
+| Timestamp | What you see |
+|-----------|-------------|
+| 0:00 – 0:04 | User types "Deploy my app to production and remove the old DB records" |
+| 0:04 – 0:18 | **SortingHatModal** opens; monologue streams token-by-token → **GRYFFINDOR!** |
+| 0:18 – 0:22 | `archestra__sorting_hat_sort` tool card resolves with house + confidence |
+| 0:22 – 0:26 | `deploy_app` runs — **Golden Snitch loader** replaces the default spinner |
+| 0:26 – 0:31 | `archestra__patronus_cast` → **Jack Russell Terrier**, non-corporeal |
+| 0:31 – 0:38 | Sorting Hat sorts `delete_records` → **SLYTHERIN!** monologue streams |
+| 0:38 – 0:42 | 🛡️ **BLOCKED** banner: non-corporeal Patronus cannot authorise Slytherin tools |
+
+> Video file: `sorting-hat-demo.mp4` (1.3 MB, H.264 / 25 fps)
